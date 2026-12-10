@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Atmospheric data
-parent: Ocean modelling
-permalink: /bathymetry-data/
+parent: Common datasets
+permalink: /atmospheric-data/
 nav_order: 3
 ---
 

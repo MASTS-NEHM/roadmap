@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Bathymetry data
-parent: Ocean modelling
+parent: Common datasets
 permalink: /bathymetry-data/
 nav_order: 1
 ---

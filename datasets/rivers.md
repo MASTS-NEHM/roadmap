@@ -1,8 +1,8 @@
 ---
 layout: page
 title: River data
-parent: Ocean modelling
-permalink: /bathymetry-data/
+parent: Common datasets
+permalink: /river-data/
 nav_order: 4
 ---
 

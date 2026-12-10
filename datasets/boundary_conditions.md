@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Boundary conditions
-parent: Ocean modelling
-permalink: /bathymetry-data/
+parent: Common datasets
+permalink: /boundary-conditions/
 nav_order: 2
 ---
 
